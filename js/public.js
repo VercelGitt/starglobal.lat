@@ -1,0 +1,1 @@
+No Content: https://starglobal.lat/js/public.js
